@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fps": 24,
+  "sources": {"bars": 72, "slate": 36},
+  "edits": [
+    {"source": "bars", "start": 12, "end": 36},
+    {"source": "slate", "start": 0, "end": 24}
+  ],
+  "captions": [
+    {"start": 0, "end": 12, "text": "Synthetic source A"},
+    {"start": 12, "end": 24, "text": "End of the first edit"},
+    {"start": 26, "end": 48, "text": "Synthetic source B"}
+  ]
+}
