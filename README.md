@@ -24,6 +24,8 @@ flowchart LR
 
 ## Evidence and scope
 
+The [Voice CRM video demonstration](https://github.com/vanderAI/vapi-voice-crm#video-demonstration) is a related production. It used a versioned scene map, Remotion for presentation, and Python, FFmpeg and ffprobe for assembly and quality checks.
+
 The November 2026 private pilot used Python with FFmpeg and ffprobe for media inventory and technical QA. It also used a versioned edit decision list and Remotion 4.0.534 with TypeScript for rendering. The R02 technical gate records 66 passing caption DOM checks covering two styles. It required human creative and semantic review. The October Instagram experiment design is related background. Its execution and outcomes were outside the pilot’s scope.
 
 Mohammad Mazloom directed the project. The Python script and sample are new portfolio tooling prepared with AI assistance and informed by the historical workflow. Frame ranges are half-open, and output positions are calculated by concatenating source spans. The script checks caption timing and local preview conformance. Caption placement and speech alignment require review of the edited media. The generated clip tests the preview verifier independently of the edit renderer.
